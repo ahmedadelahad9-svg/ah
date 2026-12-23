@@ -1,0 +1,6 @@
+{
+  "name": "CYBER NEXUS ACADEMY",
+  "description": "أكاديمية عربية متكاملة لتعليم الأمن السيبراني من الصفر حتى الاحتراف بالعامية المصرية: 14 وحدة تعليمية، 45 درساً، اختبارات تفاعلية، مختبرات Linux آمنة، ومدرس ذكي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
